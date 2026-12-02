@@ -1,6 +1,6 @@
 # hybrid-hardening-lab
 
-A Windows Server 2025 domain controller built in a Hyper-V home lab, hardened with the Microsoft Security Baseline, and scanned before and after with Greenbone (OpenVAS). Later phases sync it to an Entra ID lab tenant to test IAM automation in a hybrid setup.
+A Windows Server 2025 domain controller built in a Hyper-V home lab, hardened with the Microsoft Security Baseline, and scanned before and after with Greenbone (OpenVAS). Later phases sync it to an Entra ID lab tenant to test IAM automation in a hybrid setup, then take the tenant apart cleanly.
 
 ## Scope
 
@@ -37,6 +37,11 @@ Only free tools: Hyper-V, Windows Server 2025 evaluation, Kali Linux, Greenbone 
 | 3 | AD Recycle Bin restore | Done | Lab |
 | 3 | Retest after script fixes (verified domain, source anchor) | Done | Lab |
 | 3 | Remaining options: stale report on-prem check (bug fixed), MFA method removal | Done | Lab |
+| 4 | Tenant emptied: CA, access package, apps, groups, users | Done | Lab |
+| 4 | Sync off on DC01 and in the tenant | Done | Lab |
+| 4 | P2 trial cancelled (deleted by Microsoft 1 Jan 2027) | Done | Lab |
+| 4 | DC01 clean-up: uninstall Entra Connect, remove sync account | Planned | Lab |
+| 4 | Delete the tenant | Planned, Jan 2027 | Lab |
 
 ## Lab layout
 
@@ -57,6 +62,7 @@ Only free tools: Hyper-V, Windows Server 2025 evaluation, Kali Linux, Greenbone 
 4. [Scan results](docs/04-scan-results.md)
 5. [Sync to Entra ID](docs/05-entra-connect.md)
 6. [Hybrid joiner, mover, leaver tests](docs/06-hybrid-jml.md)
+7. [Decommission the lab tenant](docs/07-decommission.md)
 
 ## Scripts
 
