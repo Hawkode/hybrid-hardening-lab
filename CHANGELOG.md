@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Added
+- `docs/07-decommission.md`: phase 4 tenant teardown, order, commands, what blocked tenant deletion and why, gotchas, lab vs production
 - MIT licence, same as `entra-iam-automation`
 - `docs/06-hybrid-jml.md`: remaining options tested, `Get-StaleAccounts.ps1 -IncludeOnPrem` bug found and fixed, cloud leaver `-RemoveAuthMethods`
 - `docs/06-hybrid-jml.md`: retest after the `entra-iam-automation` fixes, verified-domain check and source-anchor lookup on a mismatched UPN
@@ -23,6 +24,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `scripts/Get-HardeningState.ps1`: read-only config check of the settings the baseline changes, for before/after comparison
 
 ### Changed
+- README: phase 4 status rows and docs link
 - `docs/06-hybrid-jml.md`: test 6 AD Recycle Bin restore, source anchor check, phase 3 result summary
 - README: phase 3 complete, `Pre-restore` checkpoint
 - `docs/06-hybrid-jml.md`: test 5 source of authority, script guard both ways and the Graph refusal
